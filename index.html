@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #ebecee, #d7dde4);
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 380px;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        fieldset {
+            border: none;
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        #input {
+            flex: 1;
+            padding: 12px;
+            border-radius: 12px;
+            border: 1px solid #ccc;
+            outline: none;
+            font-size: 14px;
+        }
+
+        #add {
+            background: #4caf50;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        #task-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        #task-list li {
+            background: #f2f2f2;
+            margin: 8px 0;
+            padding: 14px 18px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        #task-list li:hover {
+            background: #e6e6e6;
+        }
+
+        #task-list li.completed {
+            text-decoration: line-through;
+            opacity: 0.6;
+        }
+
+        .actions {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .complete-btn {
+            background: #4caf50;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .complete-btn:hover {
+            background: #3e8e41;
+        }
+
+        dialog {
+            padding: 20px;
+            width: 280px;
+            border-radius: 14px;
+            border: none;
+            box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        dialog h2 {
+            margin: 0 0 10px;
+        }
+
+        dialog .buttons button {
+            margin-right: 10px;
+            padding: 8px 14px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        dialog .buttons button:first-child {
+            background: #2196f3;
+            color: #fff;
+        }
+
+        dialog .buttons button:nth-child(2) {
+            background: #f44336;
+            color: #fff;
+        }
+
+        dialog .buttons button:nth-child(3) {
+            background: #777;
+            color: #fff;
+        }
+
+        .right-actions {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .menu-btn {
+            background: #ddd;
+            border: none;
+            padding: 6px 10px;
+            border-radius: 8px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        .menu-btn:hover {
+            background: #c9c9c9;
+        }
+
+        .completed {
+            text-decoration: line-through;
+            opacity: 0.5;
+            background: rgba(76, 175, 80, 0.15) !important;
+            border-left: 5px solid #4caf50;
+            backdrop-filter: blur(4px);
+            transition: 0.3s ease;
+            cursor: not-allowed;
+            pointer-events: none;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Task Manager</h2>
+
+        <fieldset>
+            <input type="text" required id="input" placeholder="Enter your task..." />
+            <button id="add">Add</button>
+        </fieldset>
+
+        <ul id="task-list">
+            <li>
+                Sample Task
+                <div class="btns">
+                    <button class="complete-btn">Done</button>
+                </div>
+            </li>
+        </ul>
+
+
+    </div>
+
+    <script src="CRUD.js"></script>
+</body>
+
+</html>
